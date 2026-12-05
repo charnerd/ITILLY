@@ -1007,10 +1007,10 @@ MonoBehaviour:
   - {fileID: 5368569374646227818}
   - {fileID: 902250648593867609}
   - {fileID: 3669222261404427000}
-  playerBoyPortrait: {fileID: 0}
-  playerGirlPortrait: {fileID: 0}
-  crushBoyPortrait: {fileID: 0}
-  crushGirlPortrait: {fileID: 0}
+  playerBoyPortrait: {fileID: 21300000, guid: 011a5b0a06f7eb34dbb1e25d7ac03214, type: 3}
+  playerGirlPortrait: {fileID: 21300000, guid: be9f5eb04d1a8c34d91afbf3651b59b7, type: 3}
+  crushBoyPortrait: {fileID: 21300000, guid: f7bfc3160a890fa419db1aaa2a69f43e, type: 3}
+  crushGirlPortrait: {fileID: 21300000, guid: abecfb954a2118f428b594c991893634, type: 3}
   charactersPerSecond: 40
   typeBlip: {fileID: 0}
   blipEveryNCharacters: 3
@@ -2083,8 +2083,8 @@ Transform:
   m_GameObject: {fileID: 3735177088032564449}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 1}
+  m_LocalPosition: {x: 0, y: 2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6005688886727129704}
@@ -2136,10 +2136,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.85882354, g: 0.18431368, b: 0.23991571, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 1613102e6ba713140aa255844569d34c, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2514,6 +2514,7 @@ GameObject:
   - component: {fileID: 2468774761280087260}
   - component: {fileID: 2645211405919084998}
   - component: {fileID: 658846870145031680}
+  - component: {fileID: 5960159003122327717}
   m_Layer: 3
   m_Name: Crush
   m_TagString: Untagged
@@ -2584,10 +2585,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.8627451, g: 0.1843137, b: 0.76553637, a: 1}
+  m_Sprite: {fileID: 21300000, guid: abecfb954a2118f428b594c991893634, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2630,17 +2631,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.4}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6, y: 1.6}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8, y: 0.8}
   m_EdgeRadius: 0
 --- !u!114 &658846870145031680
 MonoBehaviour:
@@ -2655,13 +2656,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CrushReaction
   emoteRenderer: {fileID: 3074672030530529459}
-  smallHeart: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  bigHeart: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  sweatDrop: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  angryMark: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
+  smallHeart: {fileID: 21300000, guid: 1613102e6ba713140aa255844569d34c, type: 3}
+  bigHeart: {fileID: 21300000, guid: 21ce0f32636b3524ca91f283580faa5f, type: 3}
+  sweatDrop: {fileID: 21300000, guid: b8acbc39218465a4aa4e1a51271f64b9, type: 3}
+  angryMark: {fileID: 21300000, guid: b62da54f5df17164998c403ad240cd75, type: 3}
   showDuration: 1.2
   bobHeight: 0.2
   bobSpeed: 6
+--- !u!114 &5960159003122327717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4409433672500971813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d60941c4da86744a7d4b79cc0e9ab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAppearance
+  role: 1
+  spriteRenderer: {fileID: 2468774761280087260}
+  animator: {fileID: 0}
+  nameLabel: {fileID: 0}
+  boySprite: {fileID: 21300000, guid: f7bfc3160a890fa419db1aaa2a69f43e, type: 3}
+  boyAnimator: {fileID: 0}
+  girlSprite: {fileID: 21300000, guid: abecfb954a2118f428b594c991893634, type: 3}
+  girlAnimator: {fileID: 0}
 --- !u!1 &4669400899906248886
 GameObject:
   m_ObjectHideFlags: 0
@@ -2925,6 +2946,7 @@ GameObject:
   - component: {fileID: 3248603818786387554}
   - component: {fileID: 1126125039403153914}
   - component: {fileID: 4972256213954617354}
+  - component: {fileID: 4393155676592877332}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -2994,10 +3016,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.18286443, g: 0.69217134, b: 0.8679245, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 011a5b0a06f7eb34dbb1e25d7ac03214, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3067,17 +3089,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.4}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.6, y: 1.6}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8, y: 0.8}
   m_EdgeRadius: 0
 --- !u!114 &1126125039403153914
 MonoBehaviour:
@@ -3115,6 +3137,26 @@ MonoBehaviour:
   interactKey: 101
   promptRoot: {fileID: 5733905221252925260}
   promptText: {fileID: 3818444860631380992}
+--- !u!114 &4393155676592877332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4714869739431963585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d60941c4da86744a7d4b79cc0e9ab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAppearance
+  role: 0
+  spriteRenderer: {fileID: 2495349022997593985}
+  animator: {fileID: 0}
+  nameLabel: {fileID: 0}
+  boySprite: {fileID: 21300000, guid: 011a5b0a06f7eb34dbb1e25d7ac03214, type: 3}
+  boyAnimator: {fileID: 0}
+  girlSprite: {fileID: 21300000, guid: be9f5eb04d1a8c34d91afbf3651b59b7, type: 3}
+  girlAnimator: {fileID: 0}
 --- !u!1 &4731490376839231335
 GameObject:
   m_ObjectHideFlags: 0
@@ -6653,7 +6695,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 0}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

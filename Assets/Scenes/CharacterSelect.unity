@@ -829,10 +829,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterSelectController
   playerPreview: {fileID: 1602954888}
   crushPreview: {fileID: 991008562}
-  playerBoySprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  playerGirlSprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  crushBoySprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  crushGirlSprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  playerBoySprite: {fileID: 21300000, guid: 011a5b0a06f7eb34dbb1e25d7ac03214, type: 3}
+  playerGirlSprite: {fileID: 21300000, guid: be9f5eb04d1a8c34d91afbf3651b59b7, type: 3}
+  crushBoySprite: {fileID: 21300000, guid: f7bfc3160a890fa419db1aaa2a69f43e, type: 3}
+  crushGirlSprite: {fileID: 21300000, guid: abecfb954a2118f428b594c991893634, type: 3}
   playerNameInput: {fileID: 1769847009}
   crushNameInput: {fileID: 289324483}
   defaultPlayerName: You
@@ -2058,7 +2058,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.45, b: 0.7, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2820,7 +2820,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.3, g: 0.55, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
