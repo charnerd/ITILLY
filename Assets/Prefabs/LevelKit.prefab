@@ -2493,7 +2493,6 @@ GameObject:
   - component: {fileID: 2468774761280087260}
   - component: {fileID: 2645211405919084998}
   - component: {fileID: 658846870145031680}
-  - component: {fileID: 5840363275565656258}
   m_Layer: 3
   m_Name: Crush
   m_TagString: Untagged
@@ -2642,29 +2641,6 @@ MonoBehaviour:
   showDuration: 1.2
   bobHeight: 0.2
   bobSpeed: 6
---- !u!114 &5840363275565656258
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4409433672500971813}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e17e4afbe94dcd14fbd03517f727e0f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractableActivity
-  promptText: Wave
-  attractionChange: 8
-  maxUses: 0
-  cooldownSeconds: 1
-  successChance: 1
-  failAttractionChange: -3
-  successMessage: '{crush} laughed!'
-  failMessage: ...{crush} didn't get it.
-  successSfx: {fileID: 0}
-  failSfx: {fileID: 0}
-  hideWhenUsedUp: {fileID: 0}
 --- !u!1 &4669400899906248886
 GameObject:
   m_ObjectHideFlags: 0
@@ -2698,11 +2674,11 @@ RectTransform:
   m_Children:
   - {fileID: 1141729934142471233}
   - {fileID: 4269553791678790201}
-  - {fileID: 3294890072312333779}
-  - {fileID: 734894286530904455}
   - {fileID: 1267580424260725150}
   - {fileID: 3167129694968772878}
   - {fileID: 3240410377733704948}
+  - {fileID: 3294890072312333779}
+  - {fileID: 734894286530904455}
   - {fileID: 1033308890328538213}
   - {fileID: 2647883530880172103}
   - {fileID: 5349871709814619718}
@@ -3976,7 +3952,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5983261335807636365}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -3986,7 +3962,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -150}
+  m_AnchoredPosition: {x: 0, y: -149.99988}
   m_SizeDelta: {x: 1000, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6574639059591214933
@@ -4010,7 +3986,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.78431374}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

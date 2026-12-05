@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb103be605773641ac251c39031cf14, type: 3}
+  m_Name: L1_Chat
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: Sorry, do you know where the student union is? I've been walking in circles.
+    attractionChange: 0
+    choices:
+    - text: Follow me, I'm headed that way!
+      attractionChange: 6
+      nextNode: 1
+    - text: It's on the map. Like, the big map.
+      attractionChange: -3
+      nextNode: 2
+    - text: No idea, I'm lost too. Wanna be lost together?
+      attractionChange: 8
+      nextNode: 3
+    nextNode: 0
+    endsDialogue: 0
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: You're a lifesaver. I'm {crush}, by the way.
+    attractionChange: 0
+    choices: []
+    nextNode: 0
+    endsDialogue: 1
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: ...Right. Thanks, I guess.
+    attractionChange: 0
+    choices: []
+    nextNode: 0
+    endsDialogue: 1
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: Ha! Okay, that's the best offer I've had all day.
+    attractionChange: 0
+    choices: []
+    nextNode: 0
+    endsDialogue: 1
