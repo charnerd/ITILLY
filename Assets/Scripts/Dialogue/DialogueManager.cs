@@ -241,7 +241,7 @@ public class DialogueManager : MonoBehaviour
         if (choice.attractionChange != 0) AttractionMeter.Change(choice.attractionChange, $"choice: {choice.text}");
 
         HideChoices();
-        ShowNode(choice.nextNode >= 0 ? choice.nextNode : nodeIndex + 1);
+        ShowNode(choice.nextNode > 0 ? choice.nextNode : nodeIndex + 1);   // 0 or -1 = next node
     }
 
     private void Advance()
@@ -252,7 +252,7 @@ public class DialogueManager : MonoBehaviour
             EndDialogue();
             return;
         }
-        ShowNode(node.nextNode >= 0 ? node.nextNode : nodeIndex + 1);
+        ShowNode(node.nextNode > 0 ? node.nextNode : nodeIndex + 1);   // 0 or -1 = next node
     }
 
     private void EndDialogue()

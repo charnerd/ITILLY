@@ -5,7 +5,7 @@ using UnityEngine;
 //
 // How flow works:
 //   - Nodes play in list order by default.
-//   - nextNode / choice.nextNode = -1 means "the node right after this one". Any other number jumps to that index.
+//   - nextNode / choice.nextNode = 0 or -1 means "the node right after this one". Any higher number jumps to that index.
 //   - Tick endsDialogue on the last node of each branch.
 //
 // Text tokens: {player} {crush} {they} {them} {their} {They} {partner}
