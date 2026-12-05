@@ -15,7 +15,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private string[] levelScenes =
     {
         "Level1_FirstGlance",
-        "Level2_StudyBuddies"
+        "Level2_StudyBuddies",
+        "Level3_FirstDate",
+        "Level4_SalsaNight"
     };
 
     public SaveData CurrentSave { get; private set; }

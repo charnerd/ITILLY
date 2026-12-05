@@ -5,9 +5,6 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: d1d27b5ca9ed8014e9c46ef23b7a1924
@@ -20,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level2_StudyBuddies.unity
     guid: 8c7ea01662f5a8f49a976dd6b50356bc
+  - enabled: 1
+    path: Assets/Scenes/Level3_FirstDate.unity
+    guid: 6e847d1ea8b5a5c4fa3d9fd0ce7f6ae9
+  - enabled: 1
+    path: Assets/Scenes/Level4_SalsaNight.unity
+    guid: 8e6f8bb13cafee8439d3bfb8ed0dd7e9
   - enabled: 1
     path: Assets/Scenes/Ending.unity
     guid: abb6a1d305fbb314fa1d79fcb356996c

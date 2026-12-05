@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb103be605773641ac251c39031cf14, type: 3}
+  m_Name: L4_Finale
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: You stepped on my foot like four times.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 0
+  - speaker: 0
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: Five. I was counting.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 0
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: '{player}... what are we?'
+    attractionChange: 0
+    choices:
+    - text: I don't want to see anyone else. Will you be my {partner}?
+      attractionChange: 10
+      nextNode: 3
+    - text: Uh, salsa buddies?
+      attractionChange: -15
+      nextNode: 4
+    nextNode: -1
+    endsDialogue: 0
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: Yes. Obviously yes.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 1
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: ...Oh. Okay.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 1

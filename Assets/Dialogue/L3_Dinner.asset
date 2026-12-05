@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebb103be605773641ac251c39031cf14, type: 3}
+  m_Name: L3_Dinner
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nodes:
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: So what made you want to do this tonight?
+    attractionChange: 0
+    choices:
+    - text: Honestly? I couldn't stop thinking about you.
+      attractionChange: 8
+      nextNode: 1
+    - text: My roommate dared me.
+      attractionChange: -6
+      nextNode: 2
+    - text: The food here is supposed to be amazing.
+      attractionChange: 2
+      nextNode: 3
+    nextNode: -1
+    endsDialogue: 0
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: That's... really sweet.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 1
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: Wow. Romantic.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 1
+  - speaker: 1
+    otherSpeakerName: 
+    otherPortrait: {fileID: 0}
+    text: It is! Good pick.
+    attractionChange: 0
+    choices: []
+    nextNode: -1
+    endsDialogue: 1
