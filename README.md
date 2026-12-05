@@ -102,6 +102,6 @@ Assets/
 ## Credits
 
 - **Design and development:** Charles Diggs ([@charnerd](https://github.com/charnerd))
-- **Character, floor, table, stool, fountain and bookshelf sprites:** [Tiny Dungeon](https://kenney.nl/assets/tiny-dungeon) by **Kenney** (CC0 1.0). The second crush character is a recolor of a Tiny Dungeon sprite.
-- **Emote and arrow sprites:** heart, big heart, sweat drop, anger and dance-arrow icons, original pixel art made for this project
+- **Character and fountain sprites:** [Tiny Dungeon](https://kenney.nl/assets/tiny-dungeon) by **Kenney** (CC0 1.0). The second crush character is a recolor of a Tiny Dungeon sprite.
+- **Emote, floor, table, stool, bookshelf, arrow sprites:** heart, big heart, sweat drop, anger and dance-arrow icons -> My pixel art made for this project
 - **Engine:** Unity 6 (6000.4.8f1), TextMeshPro
